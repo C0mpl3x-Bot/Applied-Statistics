@@ -6,6 +6,8 @@ This repository contains four statistical computing projects completed during my
 
 The PDFs set the theory and practical questions. Open the completed notebook in each project for my calculations, plots and observations.
 
+Click a project name for its overview, implementation details, and instructions for running the notebook.
+
 | Project | Description | Documents |
 | --- | --- | --- |
 | [Probability Measures and Exponential Distributions](probability-measures-and-exponential-distributions/README.md) | Implementation and testing of counting, length and exponential probability measures. | [Completed notebook](probability-measures-and-exponential-distributions/probability_measures_and_exponential_distributions.ipynb)<br><br>[Assignment brief](probability-measures-and-exponential-distributions/probability-measures-and-exponential-distributions-brief.pdf) |
