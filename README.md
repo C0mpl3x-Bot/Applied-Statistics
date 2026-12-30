@@ -28,9 +28,22 @@ The GDP and daily-returns notebooks need internet access to fetch their data. Th
 ~~~text
 Applied-Statistics/
 ├── README.md
+├── .gitignore
 ├── gdp-regression-and-hypothesis-testing/
+│   ├── README.md
+│   ├── gdp-regression-and-hypothesis-testing-brief.pdf
+│   └── gdp_regression_and_hypothesis_testing.ipynb
 ├── limit-theorems-and-maximum-likelihood-estimation/
+│   ├── README.md
+│   ├── limit-theorems-and-maximum-likelihood-estimation-brief.pdf
+│   └── limit_theorems_and_maximum_likelihood_estimation.ipynb
 ├── probability-measures-and-exponential-distributions/
+│   ├── README.md
+│   ├── probability-measures-and-exponential-distributions-brief.pdf
+│   └── probability_measures_and_exponential_distributions.ipynb
 ├── requirements.txt
 └── sampling-and-distribution-simulation/
+    ├── README.md
+    ├── sampling-and-distribution-simulation-brief.pdf
+    └── sampling_and_distribution_simulation.ipynb
 ~~~
