@@ -1,0 +1,10 @@
+# Direct dependencies inferred from source; validate compatible versions in your environment.
+numpy
+scipy
+matplotlib
+pandas-datareader
+# The World Bank reader uses a pandas API removed in version 3.
+pandas<3
+# pandas-datareader imports distutils, which Python removed in 3.12.
+setuptools; python_version >= "3.12"
+jupyter
