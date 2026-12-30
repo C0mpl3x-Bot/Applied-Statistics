@@ -1,6 +1,7 @@
 # Limit Theorems and Maximum Likelihood Estimation
 
-[Completed lab notebook](limit_theorems_and_maximum_likelihood_estimation.ipynb) · [Assignment brief](limit-theorems-and-maximum-likelihood-estimation-brief.pdf)
+- [Completed lab notebook](limit_theorems_and_maximum_likelihood_estimation.ipynb)
+- [Assignment brief](limit-theorems-and-maximum-likelihood-estimation-brief.pdf)
 
 ## Overview
 

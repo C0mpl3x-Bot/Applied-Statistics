@@ -1,6 +1,7 @@
 # Probability Measures and Exponential Distributions
 
-[Completed lab notebook](probability_measures_and_exponential_distributions.ipynb) · [Assignment brief](probability-measures-and-exponential-distributions-brief.pdf)
+- [Completed lab notebook](probability_measures_and_exponential_distributions.ipynb)
+- [Assignment brief](probability-measures-and-exponential-distributions-brief.pdf)
 
 ## Overview
 

@@ -1,6 +1,7 @@
 # Sampling and Distribution Simulation
 
-[Completed lab notebook](sampling_and_distribution_simulation.ipynb) · [Assignment brief](sampling-and-distribution-simulation-brief.pdf)
+- [Completed lab notebook](sampling_and_distribution_simulation.ipynb)
+- [Assignment brief](sampling-and-distribution-simulation-brief.pdf)
 
 ## Overview
 

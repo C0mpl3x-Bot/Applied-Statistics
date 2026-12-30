@@ -1,6 +1,7 @@
 # GDP Regression and Hypothesis Testing
 
-[Completed lab notebook](gdp_regression_and_hypothesis_testing.ipynb) · [Assignment brief](gdp-regression-and-hypothesis-testing-brief.pdf)
+- [Completed lab notebook](gdp_regression_and_hypothesis_testing.ipynb)
+- [Assignment brief](gdp-regression-and-hypothesis-testing-brief.pdf)
 
 ## Overview
 
